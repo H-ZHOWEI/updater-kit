@@ -1,0 +1,15 @@
+{
+  "name": "updater-kit（Android 更新库）",
+  "description": "Android 应用内更新库：GitHub Release 版本检查、多镜像下载、FileProvider 安装。属于开发者组件，不在商店上架。",
+  "version": "1.0.0",
+  "platforms": [],
+  "category": "开发工具",
+  "icon": "🧩",
+  "color": "#64748B",
+  "tags": [
+    "Android",
+    "更新库",
+    "开发者"
+  ],
+  "homepage": "https://github.com/H-ZHOWEI/updater-kit"
+}
